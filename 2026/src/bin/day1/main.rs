@@ -1,4 +1,4 @@
-use y2026::read_file::*;
+use y2026::*;
 
 type ContainerIds = Vec<u64>;
 
@@ -30,7 +30,7 @@ fn solver(container_ids: ContainerIds) -> (ContainerIds, ContainerIds) {
 }
 
 fn main() {
-    let container_ids = parse_text(read_lines("src/bin/day1/input.txt"));
+    let container_ids = parse_text(read_file("src/bin/day1/input.txt"));
     let (most_common_container_ids, least_common_container_ids) = solver(container_ids);
 
     println!("Day 1");
@@ -46,7 +46,7 @@ fn main() {
 
 #[test]
 fn example() {
-    let container_ids = parse_text(read_lines("src/bin/day1/example.txt"));
+    let container_ids = parse_text(read_file("src/bin/day1/example.txt"));
     let (most, least) = solver(container_ids);
 
     assert_eq!(
@@ -57,7 +57,7 @@ fn example() {
 
 #[test]
 fn input() {
-    let container_ids = parse_text(read_lines("src/bin/day1/input.txt"));
+    let container_ids = parse_text(read_file("src/bin/day1/input.txt"));
     let (most, least) = solver(container_ids);
 
     assert_eq!(

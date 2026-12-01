@@ -1,4 +1,4 @@
-use y2026::read_file::read_lines;
+use y2026::read_file;
 
 const EXAMPLE: &str = concat!(
     env!("CARGO_MANIFEST_DIR"),
@@ -7,7 +7,7 @@ const EXAMPLE: &str = concat!(
 
 #[test]
 fn reads_example_file() {
-    let lines = read_lines(EXAMPLE);
+    let lines = read_file(EXAMPLE);
     assert_eq!(lines.len(), 9);
     assert_eq!(lines[0], "I'm nobody! Who are you?");
     assert_eq!(lines[4], "");
