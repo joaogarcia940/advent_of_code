@@ -1,4 +1,4 @@
-use aoc::read_file::*;
+use y2026::read_file::*;
 
 type ContainerIds = Vec<u64>;
 

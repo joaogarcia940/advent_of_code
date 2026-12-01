@@ -1,4 +1,4 @@
-use aoc::read_file::read_lines;
+use y2026::read_file::read_lines;
 
 const EXAMPLE: &str = concat!(
     env!("CARGO_MANIFEST_DIR"),
