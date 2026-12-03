@@ -34,7 +34,7 @@ fn rearrange(original: &str) -> String {
 fn main() {
     let program: Vec<String> = read_file("src/bin/day2/input.txt");
 
-    println!("Day 1");
+    println!("Day 2");
     println!("\tPart 1: {}", run(&program[0]));
     println!("\tPart 2: {}", run(&rearrange(&program[0])));
 }
